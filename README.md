@@ -1,50 +1,64 @@
-# Welcome to your Expo app 👋
+# CMS Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native mobile application for Cooperative Management System built with Expo.
 
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## 🚀 Quick Start
 
 ```bash
-npm run reset-project
+# Install dependencies
+npm install
+
+# Start development server
+npm start
+
+# Run on Android
+npm run android
+
+# Run on iOS (macOS only)
+npm run ios
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📱 Features
 
-## Learn more
+- **Dashboard**: User balance, loan progress, and transactions
+- **Balance Card**: Account balance with visibility toggle
+- **Loan Progress**: Circular progress indicator
+- **Action Buttons**: Quick access to main features
+- **Transaction History**: Recent transactions display
+- **Bottom Navigation**: Custom animated navigation
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🏗️ Project Structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```
+cms/
+├── app/                    # Expo Router screens
+├── src/
+│   ├── components/         # UI components
+│   │   ├── cards/         # Card components
+│   │   ├── navigation/    # Navigation components
+│   │   └── ui/           # UI components
+│   ├── constants/         # App constants
+│   └── utils/            # Utility functions
+└── package.json
+```
 
-## Join the community
+## 🎨 Design
 
-Join our community of developers creating universal apps.
+- **Primary Color**: #031A6E (Dark Blue)
+- **Background**: #f5f5f5 (Light Gray)
+- **Responsive**: Scales with screen size
+- **Modern UI**: Clean, card-based design
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📦 Tech Stack
+
+- **React Native** 0.79.6
+- **Expo** ~53.0.22
+- **Expo Router** ~5.1.5
+- **React Native SVG** ^15.13.0
+
+## 🛠️ Development
+
+- **Linting**: ESLint with Expo config
+- **Code Style**: Consistent naming conventions
+- **Components**: Modular, reusable design
+- **Performance**: Optimized with React hooks
